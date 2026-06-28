@@ -29,4 +29,4 @@ for i in range(3):
 # markalar.append(marka)
 
 print(markalar)
-
+print("bu bir test kodudur")
