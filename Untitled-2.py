@@ -30,3 +30,4 @@ for i in range(3):
 
 print(markalar)
 print("bu bir test kodudur")
+print("bu bir değişikliktir")
